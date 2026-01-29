@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kirt Navarro - Resume</title>
+  <meta name="description" content="Kirt Navarro" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <canvas id="bg-bubbles" aria-hidden="true"></canvas>
+
+  <header class="topbar glass">
+    <div class="brand">
+      <span class="dot"></span>
+      <div class="brand-text">
+        <h1>Kirt Navarro</h1>
+        <p>Aspiring Computer Engineer</p>
+      </div>
+    </div>
+    <div class="actions">
+      <a class="btn btn-neutral" href="https://www.instagram.com/faust_3131/" target="_blank"
+        rel="noopener">Instagram</a>
+      <a class="btn btn-neutral" href="https://github.com/Kirt-ojt" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn btn-neutral" href="https://www.facebook.com/kirt.navarro.2024" target="_blank"
+        rel="noopener">Facebook</a>
+      <button class="btn btn-primary" id="btn-theme">Toggle Theme</button>
+    </div>
+  </header>
+
+  <main class="main-scroll">
+    <section class="hero-section" data-aos="fade-up" data-aos-offset="60">
+      <div class="hero-inner">
+        <div class="hero-photo-float" data-aos="fade-right" data-aos-delay="100">
+          <img src="assets/kirt-profile.png" alt="Kirt Navarro" class="hero-photo" />
+        </div>
+        <div class="hero-content-wrap">
+          <div class="hero-content hero-info-rect">
+            <h2 class="hero-title">Kirt Rommar G. Navarro</h2>
+            <p class="subtitle"><span id="typing"></span></p>
+            <p class="lead">
+              To gain practical experience and develop my skills as an aspiring
+              Computer Engineer in a professional setting. I seek an opportunity to
+              apply my knowledge, contribute meaningfully to the company, and
+              grow personally and professionally.
+            </p>
+            <div class="contact-pills">
+              <a class="pill" href="mailto:kirtrommarn@gmail.com">✉ Email</a>
+              <a class="pill" href="tel:+989197547949">☎ +63 915 446 3295</a>
+              <span class="pill">📍 Cavite, Philippines</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card glass about-me-section section-block" data-aos="fade-up" data-aos-offset="80">
+      <h3 class="section-title about-me-title">About Me</h3>
+      <p class="about-me-text">
+        I'm a 3rd-year Computer Engineering student at PUP Paranaque with a passion for building things—from games in
+        PyGame to frontend experiments. I love connecting tech with people: whether it's leading teams, hosting events
+        as MC, or diving into AI, robotics, and mechatronics. I'm always learning, iterating, and looking for the next
+        challenge where I can contribute and grow.
+      </p>
+      <a class="btn btn-primary btn-download-cv" href="Navarro CV.pdf" download>Download CV</a>
+    </section>
+
+    <section class="card glass section-block skills-box" id="skills" data-aos="fade-up" data-aos-offset="100">
+      <h3 class="section-title">Key Skills — Programming</h3>
+      <div class="skills-single">
+        <ul class="chips chips-large">
+          <li data-aos="fade-up" data-aos-delay="80"><img class="skill-icon"
+              src="https://cdn.simpleicons.org/html5/E34F26" alt="" /><span>HTML</span></li>
+          <li data-aos="fade-up" data-aos-delay="100"><i class="fa-brands fa-css3-alt"
+              style="color: #264de4;"></i><span>CSS</span></li>
+          <li data-aos="fade-up" data-aos-delay="120"><img class="skill-icon"
+              src="https://cdn.simpleicons.org/javascript/F7DF1E" alt="" /><span>JavaScript</span></li>
+          <li data-aos="fade-up" data-aos-delay="140"><img class="skill-icon"
+              src="https://cdn.simpleicons.org/python/3776AB" alt="" /><span>PyGame</span></li>
+          <li data-aos="fade-up" data-aos-delay="160"><img class="skill-icon"
+              src="https://cdn.simpleicons.org/python/3776AB" alt="" /><span>Python</span></li>
+          <li data-aos="fade-up" data-aos-delay="180"><i class="fa-solid fa-file-word"
+              style="color: #2b579a;"></i><span>Microsoft Word</span></li>
+          <li data-aos="fade-up" data-aos-delay="200"><i class="fa-solid fa-file-excel"
+              style="color: #217346;"></i><span>Microsoft Excel</span></li>
+          <li data-aos="fade-up" data-aos-delay="220"><img class="skill-icon"
+              src="https://cdn.simpleicons.org/canva/00C4CC" alt="" /><span>Canva</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="card glass section-block skills-box" data-aos="fade-up" data-aos-offset="100">
+      <h3 class="section-title">Communication Skills</h3>
+      <div class="skills-single">
+        <ul class="chips chips-large">
+          <li data-aos="fade-up" data-aos-delay="80"><i class="fa-solid fa-microphone-lines"
+              style="color: #ff6b6b;"></i><span>Public Speaking</span></li>
+          <li data-aos="fade-up" data-aos-delay="120"><i class="fa-solid fa-comments"
+              style="color: #4ecdc4;"></i><span>Debate</span></li>
+          <li data-aos="fade-up" data-aos-delay="160"><i class="fa-solid fa-ear-listen"
+              style="color: #ffe66d;"></i><span>Active Listening</span></li>
+          <li data-aos="fade-up" data-aos-delay="200"><i class="fa-solid fa-pen-nib"
+              style="color: #a29bfe;"></i><span>Technical Writing</span></li>
+          <li data-aos="fade-up" data-aos-delay="240"><i class="fa-solid fa-handshake"
+              style="color: #00b894;"></i><span>Negotiation</span></li>
+          <li data-aos="fade-up" data-aos-delay="280"><i class="fa-solid fa-book-open"
+              style="color: #fd79a8;"></i><span>Storytelling</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="card glass section-block skills-box" data-aos="fade-up" data-aos-offset="100">
+      <h3 class="section-title">Interpersonal & Leadership</h3>
+      <div class="skills-single">
+        <ul class="chips chips-large">
+          <li data-aos="fade-up" data-aos-delay="80"><i class="fa-solid fa-lightbulb"
+              style="color: #ff9f43;"></i><span>Problem Solving</span></li>
+          <li data-aos="fade-up" data-aos-delay="120"><i class="fa-solid fa-people-group"
+              style="color: #54a0ff;"></i><span>Teamwork</span></li>
+          <li data-aos="fade-up" data-aos-delay="160"><i class="fa-solid fa-trophy"
+              style="color: #feca57;"></i><span>Technical Leadership</span></li>
+          <li data-aos="fade-up" data-aos-delay="200"><i class="fa-solid fa-chess"
+              style="color: #5f27cd;"></i><span>Strategy</span></li>
+          <li data-aos="fade-up" data-aos-delay="240"><i class="fa-solid fa-user-graduate"
+              style="color: #1dd1a1;"></i><span>Mentoring</span></li>
+          <li data-aos="fade-up" data-aos-delay="280"><i class="fa-solid fa-sliders"
+              style="color: #ff6b81;"></i><span>Adaptability</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="card glass section-block" id="education" data-aos="fade-up" data-aos-offset="100">
+      <h3 class="section-title">Educational Background</h3>
+      <div class="timeline">
+        <div class="t-item" data-aos="fade-right" data-aos-offset="80">
+          <div class="t-dot"></div>
+          <div class="t-content">
+            <h4>Polytechnic University of the Philippines - Paranaque City Campus</h4>
+            <span class="t-meta">2023 - Present</span>
+            <ul>
+              <li>Currently a 3rd-Year Computer Engineering student</li>
+              <li>Designed a game using pygame for our OOP Class</li>
+              <li>Master of Ceremony</li>
+              <li>Currently studying more python and frontend tools</li>
+            </ul>
+          </div>
+        </div>
+        <div class="t-item" data-aos="fade-right" data-aos-delay="60">
+          <div class="t-dot"></div>
+          <div class="t-content">
+            <h4>Olivarez College - Paranaque City</h4>
+            <span class="t-meta">2021 - 2023</span>
+            <ul>
+              <li>Finished the strand STEM (Science, Technology, Engineering, and Mathematics)</li>
+              <li>Makes me more interested in technology and computer engineering</li>
+            </ul>
+          </div>
+        </div>
+        <div class="t-item" data-aos="fade-right" data-aos-delay="120">
+          <div class="t-dot"></div>
+          <div class="t-content">
+            <h4>Paranaque National High School - Main</h4>
+            <span class="t-meta">2017 - 2021</span>
+            <ul>
+              <li>High school taught me that failure isn’t the end, but an opportunity to improve and grow.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card glass section-block" data-aos="fade-up" data-aos-offset="100" id="projects">
+      <h3 class="section-title">Academic Focus & Experience</h3>
+
+      <div class="grid">
+        <div class="bubble" data-aos="zoom-in" data-aos-delay="50" style="border-radius: 20px;">
+          <div class="bubble-head">
+            <i class="fa-solid fa-brain" style="color: #10a37f;"></i>
+            <h4>Artificial Intelligence</h4>
+          </div>
+          <p>
+            Strong interest in machine learning, neural networks, and applied AI
+            through coursework and academic activities.
+          </p>
+        </div>
+
+        <div class="bubble" data-aos="zoom-in" data-aos-delay="100" style="border-radius: 20px;">
+          <div class="bubble-head">
+            <i class="fa-solid fa-robot" style="color: #00A0E9;"></i>
+            <h4>Robotics</h4>
+          </div>
+          <p>
+            Strong interest in robotics systems, automation, and intelligent machines
+            through coursework, hands-on projects, and academic activities.
+          </p>
+        </div>
+        <div class="bubble" data-aos="zoom-in" data-aos-delay="100" style="border-radius: 20px;">
+          <div class="bubble-head">
+            <i class="fa-solid fa-microchip" style="color: #00979D;"></i>
+            <h4>Mechatronics</h4>
+          </div>
+          <p>
+            Strong interest in electromechanical systems, sensors, actuators, and control
+            hardware through interdisciplinary coursework and hands-on experimentation.
+          </p>
+        </div>
+
+        <div class="bubble" data-aos="zoom-in" data-aos-delay="100" style="border-radius: 20px;">
+          <div class="bubble-head">
+            <i class="fa-solid fa-network-wired" style="color: #ff9f43;"></i>
+            <h4>Internet of Things</h4>
+          </div>
+          <p>
+            Exploring interconnected devices and smart systems, focusing on data collection,
+            automation, and real-time monitoring solutions.
+          </p>
+        </div>
+
+        <div class="bubble" data-aos="zoom-in" data-aos-delay="100" style="border-radius: 20px;">
+          <div class="bubble-head">
+            <i class="fa-solid fa-memory" style="color: #54a0ff;"></i>
+            <h4>Embedded Systems</h4>
+          </div>
+          <p>
+            Designing specialized computing systems with dedicated functions, bridging
+            software and hardware for efficient real-time processing.
+          </p>
+        </div>
+
+        <div class="bubble" data-aos="zoom-in" data-aos-delay="100" style="border-radius: 20px;">
+          <div class="bubble-head">
+            <i class="fa-solid fa-code" style="color: #f368e0;"></i>
+            <h4>Web Technologies</h4>
+          </div>
+          <p>
+            Building responsive and interactive web applications, focusing on modern
+            frontend frameworks and user-centric design experiences.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card glass section-block contact-section" data-aos="fade-up" data-aos-offset="100" id="contact">
+      <div class="contact-header">
+        <h3 class="section-title contact-title">Let's Work Together</h3>
+        <p class="section-subtitle contact-subtitle">
+          Have a project in mind or just want to say hi? I'd love to hear from you.
+        </p>
+      </div>
+
+      <div class="contact-container">
+        <div class="contact-details">
+          <div class="contact-item">
+            <span class="c-label">Email</span>
+            <a class="c-link" href="mailto:kirtrommarn@gmail.com">kirtrommarn@gmail.com</a>
+          </div>
+          <div class="contact-item">
+            <span class="c-label">Phone</span>
+            <a class="c-link" href="tel:+639154463295">+63 915 446 3295</a>
+          </div>
+          <div class="contact-item">
+            <span class="c-label">Location</span>
+            <span class="c-text">Cavite, Philippines</span>
+          </div>
+
+          <div class="social-links-big">
+            <a href="https://www.instagram.com/faust_3131/" target="_blank" rel="noopener">Instagram</a>
+            <a href="https://github.com/Kirt-ojt" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://www.facebook.com/kirt.navarro.2024" target="_blank" rel="noopener">Facebook</a>
+          </div>
+        </div>
+
+        <form class="contact-form-big">
+          <div class="form-group">
+            <input type="text" id="name" placeholder=" " required />
+            <label for="name">Your Name</label>
+          </div>
+          <div class="form-group">
+            <input type="email" id="email" placeholder=" " required />
+            <label for="email">Your Email</label>
+          </div>
+          <div class="form-group">
+            <textarea id="message" rows="5" placeholder=" " required></textarea>
+            <label for="message">Tell me about your project...</label>
+          </div>
+          <button type="submit" class="btn btn-primary btn-submit-big">Send Message</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">© <span id="year"></span> Kirt Navarro</footer>
+
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
